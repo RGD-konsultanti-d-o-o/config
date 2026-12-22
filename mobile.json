@@ -1,1 +1,1 @@
-{"payload":"{\"version\":7,\"sapPrefixes\":[\"https://api.mirnaluka.org/mob\",\"https://api.tihareka.org/mob\"]}","signature":"75PT7hEZ6fC7V/co35eyrJZm1J2HbBIU+WTR8VHNmyM5mQXd/eICFbKVzPAzRyrL/bLBaQn8j4SEjY6U+NV0CA=="}
+{"payload":"{\"version\":8,\"sapPrefixes\":[\"https://api.mirnaluka.org/mob\",\"https://api.tihareka.org/mob\"],\"updateHosts\":[\"preuzmi.mirnaluka.org\",\"preuzmi.tihareka.org\"],\"minAppVersionCode\":9}","signature":"PDHEqYpoFr7OQnjx2LQK82a3JHi/cb/Wz0gyt92HnaElAv92LUYoNaOHbJTw6TRHqdFxhmPkMUQepaMccB0jCg=="}
